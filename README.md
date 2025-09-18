@@ -10,6 +10,26 @@ A standalone React application that generates personalized recipes based on user
 - 🚀 **Fast & Lightweight** - Built with Vite for optimal performance
 - 📱 **Mobile Friendly** - Responsive design that works on all devices
 
+## Quick Start
+
+If you want to get up and running immediately:
+
+```bash
+# Clone and navigate to the project
+git clone <repository-url>
+cd personalized-recipe-generator
+
+# Install all dependencies (this may take a few minutes)
+npm install
+npm install @radix-ui/react-label @radix-ui/react-select @radix-ui/react-checkbox @radix-ui/react-slot @radix-ui/react-accordion @radix-ui/react-alert-dialog @radix-ui/react-aspect-ratio @radix-ui/react-avatar @radix-ui/react-collapsible @radix-ui/react-context-menu @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-hover-card @radix-ui/react-menubar @radix-ui/react-navigation-menu @radix-ui/react-popover @radix-ui/react-progress @radix-ui/react-radio-group @radix-ui/react-scroll-area @radix-ui/react-separator @radix-ui/react-slider @radix-ui/react-switch @radix-ui/react-tabs @radix-ui/react-toast @radix-ui/react-toggle @radix-ui/react-toggle-group @radix-ui/react-tooltip
+npm install tailwindcss-animate
+
+# Start the development server
+npm run dev
+
+# Open http://localhost:5173 in your browser
+```
+
 ## Getting Started
 
 ### Prerequisites
@@ -19,27 +39,68 @@ A standalone React application that generates personalized recipes based on user
 
 ### Installation
 
-1. Clone the repository:
+1. **Clone the repository:**
+
 ```bash
 git clone <repository-url>
 cd personalized-recipe-generator
 ```
 
-2. Install dependencies:
+2. **Install base dependencies:**
+
 ```bash
 npm install
 ```
 
-3. Start the development server:
+3. **Install required Radix UI components:**
+
+```bash
+npm install @radix-ui/react-label @radix-ui/react-select @radix-ui/react-checkbox @radix-ui/react-slot @radix-ui/react-accordion @radix-ui/react-alert-dialog @radix-ui/react-aspect-ratio @radix-ui/react-avatar @radix-ui/react-collapsible @radix-ui/react-context-menu @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-hover-card @radix-ui/react-menubar @radix-ui/react-navigation-menu @radix-ui/react-popover @radix-ui/react-progress @radix-ui/react-radio-group @radix-ui/react-scroll-area @radix-ui/react-separator @radix-ui/react-slider @radix-ui/react-switch @radix-ui/react-tabs @radix-ui/react-toast @radix-ui/react-toggle @radix-ui/react-toggle-group @radix-ui/react-tooltip
+```
+
+4. **Install Tailwind CSS animation plugin:**
+
+```bash
+npm install tailwindcss-animate
+```
+
+5. **Start the development server:**
+
 ```bash
 npm run dev
 ```
 
-4. Open your browser and navigate to `http://localhost:5173`
+6. **Open your browser and navigate to `http://localhost:5173`**
+
+### Troubleshooting
+
+If you encounter import errors for Radix UI components or Tailwind CSS issues:
+
+1. **Stop the development server** (Ctrl+C)
+2. **Clear node_modules and reinstall:**
+
+```bash
+rm -rf node_modules package-lock.json
+npm install
+```
+
+3. **Reinstall the required dependencies** (steps 3-4 above)
+4. **Restart the development server:**
+
+```bash
+npm run dev
+```
+
+### Common Issues
+
+- **"Failed to resolve import @radix-ui/react-\*"** - Make sure all Radix UI packages are installed
+- **"Cannot find module 'tailwindcss-animate'"** - Install the tailwindcss-animate package
+- **Port 5173 already in use** - Kill existing processes: `pkill -f vite` or use a different port: `npm run dev -- --port 3000`
 
 ## Usage
 
 1. **Fill out the survey form** with your preferences:
+
    - Describe what you'd like to cook or eat
    - Select dietary preferences (vegetarian, vegan, keto, etc.)
    - Choose health restrictions (gluten-free, dairy-free, etc.)
@@ -49,6 +110,7 @@ npm run dev
 2. **Generate recipes** by clicking the "Generate Personalized Recipes" button
 
 3. **View recipes** with:
+
    - Recipe images and details
    - Cooking time and serving information
    - Expandable ingredient lists
@@ -72,7 +134,8 @@ The app uses the Spoonacular API for recipe data. The API key is included in the
 - **React 18** - Frontend framework
 - **TypeScript** - Type safety
 - **Vite** - Build tool and dev server
-- **Tailwind CSS** - Styling
+- **Tailwind CSS** - Styling with animations
+- **Radix UI** - Accessible UI component primitives
 - **Lucide React** - Icons
 - **Spoonacular API** - Recipe data
 
@@ -106,6 +169,7 @@ personalized-recipe-generator/
 To deploy this application:
 
 1. Build the project:
+
 ```bash
 npm run build
 ```
